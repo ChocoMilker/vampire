@@ -39,7 +39,7 @@ button, input, select, textarea, dialog, fieldset {
 
 button { cursor: pointer; padding: 3px 8px; }
 button + button { margin-left: 5px; }
-/* 分類切換時，只有未被隱藏的欄位才顯示。 */
+
 label:not([hidden]) { display: block; margin: 10px 0; }
 #scene[hidden] { display: none; }
 input, select, textarea { padding: 4px; }
@@ -215,6 +215,19 @@ body {
   font-weight: 900;
   line-height: 1.4;
   overflow-wrap: anywhere;
+}
+
+
+.sheet dl, #viewer .meta {
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 600px) {
+  .sheet dl, #viewer .meta { font-size: 18px; }
+  .sheet dt { float: none; }
+  .sheet dd { margin: 0 0 12px; }
 }
 </style></head><body><header>
     <h1>吸血鬼與直銷哥</h1>
