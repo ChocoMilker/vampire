@@ -1,0 +1,365 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>吸血鬼與直銷哥</title><style>
+html { color-scheme: dark; }
+body {
+  background: black;
+  color: white;
+  font-family: "PingFang TC", "Hiragino Sans", "Microsoft JhengHei", sans-serif;
+  max-width: 800px;
+  margin: 16px auto;
+  padding: 0 12px;
+  overflow-wrap: anywhere;
+}
+h1 { font-size: 28px; }
+h2 { font-size: 22px; }
+h3 { font-size: 20px; margin: 10px 0; }
+
+
+nav button, nav a {
+  color: white;
+  border: none;
+  background: black;
+  font: inherit;
+  padding: 0;
+  margin-right: 8px;
+  text-decoration: underline;
+}
+button[aria-pressed=true] { font-weight: bold; }
+nav button[aria-pressed=true] { text-decoration: none; }
+#private { margin-top: 16px; }
+header { border-bottom: 1px solid white; padding-bottom: 16px; }
+
+button, input, select, textarea, dialog, fieldset {
+  color: white;
+  background: black;
+  border: 1px solid white;
+  font: inherit;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+button { cursor: pointer; padding: 3px 8px; }
+button + button { margin-left: 5px; }
+/* 分類切換時，只有未被隱藏的欄位才顯示。 */
+label:not([hidden]) { display: block; margin: 10px 0; }
+#scene[hidden] { display: none; }
+input, select, textarea { padding: 4px; }
+input:not([type=checkbox]), select, textarea {
+  display: block;
+  width: 100%;
+  margin-top: 4px;
+}
+input::file-selector-button { background: black; color: white; border: 1px solid white; }
+fieldset { min-width: 0; }
+
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+dialog { max-width: 94vw; max-height: 90vh; }
+dialog h2 { margin: 0 auto 0 0; }
+#upload { width: 440px; }
+#large img { max-width: 80vw; max-height: 65vh; }
+
+article { margin: 24px 0 36px; }
+.art { display: block; border: none; padding: 0; cursor: zoom-in; }
+.art img { display: block; max-width: 100%; max-height: 65vh; }
+.choices button, .sheet button { margin: 6px 6px 0 0; overflow-wrap: anywhere; }
+.choices button[aria-pressed=true] { text-decoration: underline; }
+
+dl { margin: 0; line-height: 1.8; }
+dt { float: left; clear: left; }
+dd { margin-left: 6em; white-space: pre-wrap; }
+#story { margin: 20px 0; white-space: pre-line; font-size: 18px; line-height: 1.8; }
+
+
+
+
+
+
+select {
+  appearance: none;          
+  -webkit-appearance: none;  
+
+  background-color: black;   
+  color: white;           
+
+  border: 1px solid #888;   
+  border-radius: 5px;   
+  padding: 8px 12px;     
+
+  font-size: 16px;        
+  cursor: pointer;      
+}
+
+
+select:focus {
+  outline: none;             
+  border-color: white;      
+}
+
+
+option {
+  background-color: black;
+  color: white;
+}
+
+input:not([type="checkbox"]),
+textarea {
+  background: black;
+  color: white;
+  border: 1px solid #888;
+  border-radius: 5px;
+  padding: 8px 12px;
+}
+
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: white;
+}
+
+body, h1, h2, h3, p, button, input, textarea, select, option, label {
+  font-family: "Songti TC", "新細明體", "SimSun", serif;
+}
+
+body {
+ 
+  background-size: cover;       
+  background-position: center; 
+  background-repeat: no-repeat; 
+  background-attachment: fixed; 
+}
+
+
+body {
+  color: #302c29;
+  font-family: "Songti TC", "新細明體", serif;
+  padding-top: 30px;
+}
+
+
+h1 {
+  font-size: 36px;
+  margin-bottom: 25px;
+  color: #302c29;
+}
+
+nav button, nav a {
+  background: transparent;
+  color: #302c29;
+  border: none;
+  text-decoration: none;
+  font-size: 18px;
+
+  margin-right: 20px;
+  padding: 5px 0;
+}
+
+#private button {
+  background: transparent;
+  color: #302c29;
+  border: 1px solid #302c29;
+  border-radius: 4px;
+  padding: 5px 15px;
+  font-size: 15px;
+}
+
+
+#private button:hover {
+  background: #302c29;
+  color: white;
+}
+
+
+
+
+#grid {
+  margin-top: 35px;
+}
+
+.art {
+  background: transparent;
+}
+
+
+h3, dt, dd {
+  color: #302c29;
+}
+
+
+body {
+  background: #A54836;
+  color: white;
+}
+
+
+#private button {
+  color: white;
+  border: 1px solid white;
+}
+
+/* 致謝與網站製作名單，保留輸入時的換行。 */
+#credits { margin: 36px 0; border-top: 1px solid currentColor; }
+#credits h2 { font-size: 19px; margin: 22px 0 8px; }
+#credits p { white-space: pre-wrap; line-height: 1.8; margin: 0; }
+#credits textarea { resize: vertical; }
+#credits small { display: block; margin-top: 8px; }
+</style></head><body><header>
+    <h1>吸血鬼與直銷哥</h1>
+    <nav aria-label="作品分類">
+      <button aria-pressed="true">人物設定</button>
+      <button aria-pressed="false">場景</button>
+      <button aria-pressed="false">劇情大綱</button>
+    </nav>
+
+   
+    
+  </header><main>
+
+    <section id="story" hidden="">哈哈哈</section>
+
+    
+    <section id="grid"></section>
+
+    
+    
+    
+    <footer id="credits">
+      <section>
+        <h2 id="thanksTitle">Special Thanks （依上線狀態排列）</h2>
+        <p>玉木
+火焰龍捲風赫克托
+讚
+Momo
+黎明
+Kawa
+Mrs.Scarletella
+Wah OwO
+（依上線狀態排列）</p>
+      </section>
+      <section>
+        <h2 id="creditTitle">Site Credit: </h2>
+        <p id="siteCredit">＠ChocoMilker</p>
+      </section>
+      
+    </footer>
+  </main><dialog id="viewer">
+    <div class="row">
+      <h2></h2>
+      <button class="close" aria-label="關閉">×</button>
+    </div>
+    <div id="large"></div>
+    <div class="row">
+      <span class="meta"></span>
+      
+      
+    </div>
+  </dialog><script>function profiles(grid, items, category, openImage, favorite) {
+  grid.replaceChildren()
+  const character = category === '人物設定'
+  const scene = category === '場景'
+
+  const groups = new Map()
+  for (const w of items) {
+    if ((w.category || '人物設定') !== category) continue
+    // 角色用姓名分組，場景用場景名稱分組。未命名的作品各自顯示。
+    const name = character ? w.person : scene ? w.title : ''
+    const key = name?.trim() || w
+    if (!groups.has(key)) groups.set(key, [])
+    groups.get(key).push(w)
+  }
+
+  function node(parent, tag, text, cls) {
+    const el = document.createElement(tag)
+    if (cls) el.className = cls
+    if (text) el.textContent = text
+    parent.append(el)
+    return el
+  }
+  
+  for (const group of groups.values()) {
+   
+    if (character || scene) group.sort((a, b) => a.id - b.id)
+    const card = node(grid,'article',null,character?'character':'landscape')
+    const figure = node(card,'div',null,'figure')
+    const art = node(figure,'button',null,'art')
+    const image = node(art,'img')
+    const sheet = node(card,'section',null,'sheet')
+    const bar = node(sheet,'div',null,'row')
+    const tools = node(bar,'div')
+    const heading = node(sheet,'h3')
+    const details = node(sheet,'dl')
+    const choices = node(figure,'div',null,'choices')
+
+    function select(w) {
+      
+      const source = w.url || w.src
+      art.hidden = !source
+      image.loading = "lazy"
+      if (source) image.src = source
+      else image.removeAttribute('src')
+      image.alt = w.title || w.person || "未命名作品"
+      art.ariaLabel = '放大'+image.alt
+      art.onclick = () => openImage(w)
+     
+      heading.textContent = w.title || '未命名作品'
+      if (character && w.person) heading.textContent = w.person
+      details.replaceChildren()
+   
+      function field(name, value) {
+        if (!value) return
+        node(details,'dt',name)
+        node(details,'dd',value)
+      }
+      // 人物與場景使用不同的介紹欄。
+      if (character) {
+        field('角色類型',w.kind)
+        field('作品名稱',w.title)
+        field('媒材',w.medium)
+        field('創作日期',w.date)
+      }
+      field('作者',w.artist)
+      field('聯絡資訊',w.contact)
+      if (character) field('角色介紹',w.bio)
+      field('小巧思', w.idea)
+
+      tools.replaceChildren()
+      if (favorite) favorite(tools,w)
+
+      for (let i = 0; i < choices.children.length; i++) {
+        choices.children[i].setAttribute('aria-pressed', group[i] === w)
+      }
+    }
+
+    if (group.length > 1) {
+      for (const w of group) {
+        const number = choices.children.length + 1
+        const button = node(choices, 'button', '作品 ' + number + (!scene && w.title ? ' · ' + w.title : ''))
+        button.onclick = function () { select(w) }
+      }
+    }
+    select(group[0])
+  }
+}
+;(function browse(items) {
+  const find = s => document.querySelector(s)
+  const grid = find('#grid')
+
+  const tabs = document.querySelectorAll('nav button')
+  function display(name) {
+    for (const tab of tabs) tab.setAttribute('aria-pressed', tab.textContent === name)
+    find('#story').hidden = name !== '劇情大綱' || !find('#story').textContent
+
+    profiles(grid,items,name,w=>{
+      find('#viewer h2').textContent = w.title || w.person || '未命名作品'
+      find('#viewer .meta').textContent=w.artist
+      const image=new Image()
+      image.src=w.src
+      image.alt=w.title
+      find('#large').replaceChildren(image)
+      find('#viewer').showModal()
+    })
+  }
+
+  for (const tab of tabs) tab.onclick=()=>display(tab.textContent)
+  display(items[0]?.category || '劇情大綱')
+  find('.close').onclick = () => find('#viewer').close()
+})([{"category":"場景","title":"通緝單","artist":"玉木","src":"art-01.png","idea":"","id":43},{"category":"場景","title":"通緝單","artist":"玉木","src":"art-02.png","idea":"","id":42},{"category":"場景","title":"便利商店","artist":"","src":"art-03.png","idea":"","id":41},{"category":"場景","title":"便利商店","artist":"","src":"art-04.png","idea":"","id":40},{"category":"場景","title":"便利商店","artist":"","src":"art-05.png","idea":"","id":39},{"category":"場景","title":"便利商店","artist":"玉木","src":"art-06.png","idea":"","id":38},{"category":"場景","title":"公寓 2","artist":"","src":"art-07.png","idea":"","id":37},{"category":"場景","title":"公寓 2","artist":"","src":"art-08.png","idea":"","id":36},{"category":"場景","title":"公寓 2","artist":"","src":"art-09.png","idea":"","id":35},{"category":"場景","title":"公寓 2","artist":"玉木","src":"art-10.png","idea":"","id":34},{"category":"場景","title":"公寓 1","artist":"","src":"art-11.png","idea":"","id":33},{"category":"場景","title":"公寓 1","artist":"玉木","src":"art-12.png","idea":"","id":32},{"category":"場景","title":"公寓 1","artist":"玉木","src":"art-13.png","idea":"","id":31},{"category":"人物設定","title":"小表情 3","artist":"","src":"art-14.png","person":"何昭熙（招娣）","kind":"","medium":"","date":"2026-11-28","bio":"","id":30},{"category":"人物設定","title":"小表情 2","artist":"","src":"art-15.png","person":"何昭熙（招娣）","kind":"","medium":"","date":"","bio":"","id":29},{"category":"人物設定","title":"小表情 1","artist":"","src":"art-16.png","person":"何昭熙（招娣）","kind":"","medium":"","date":"2026-11-28","bio":"","id":28},{"category":"人物設定","title":"線稿","artist":"","src":"art-17.png","person":"何昭熙（招娣）","kind":"","medium":"","date":"2026-09-30","bio":"","id":27},{"category":"人物設定","title":"半身","artist":"","src":"art-18.png","person":"何昭熙（招娣）","kind":"","medium":"","date":"2026-11-28","bio":"","id":26},{"category":"人物設定","title":"角色立繪","artist":"玉木","src":"art-19.png","person":"何昭熙（招娣）","kind":"人類","medium":"電繪","date":"2026-09-30","bio":"生來就不被待見的孩子⋯⋯\n何昭熙自出生前就被嫌棄🥺\n父親是傳統重男輕女的垃圾🗑️母親因身體虛弱在生下她後就離去了\n活在被打壓的環境導致何昭熙的極度自卑與封閉\n特殊的瞳孔讓他成為被霸凌的對象\n父親也常罵他是惡魔的象徵\n讀完國中後就休學在家打工+自學\n（有希望讓他成為中期找7-11員工的後場人員啦🥺）","id":25},{"category":"人物設定","title":"角色立繪","artist":"Wah OwO","src":"art-20.png","person":"Evie（艾薇）","kind":"人類","medium":"電繪","date":"2026-09-25","bio":"種族：人類 \n身高：168\n年齡：22\n性別：女\n興趣：打扮得像哥德吸血鬼\n附註：是個大姐姐","id":24},{"category":"人物設定","title":"小表情 3","artist":"","src":"art-21.png","person":"埃德蒙（Dracula ．Edmund）","kind":"","medium":"","date":"2026-11-27","bio":"","id":23},{"category":"人物設定","title":"小表情 2","artist":"","src":"art-22.png","person":"埃德蒙（Dracula ．Edmund）","kind":"","medium":"","date":"2026-11-27","bio":"","id":22},{"category":"人物設定","title":"小表情 1","artist":"","src":"art-23.png","person":"埃德蒙（Dracula ．Edmund）","kind":"","medium":"","date":"2026-11-27","bio":"","id":21},{"category":"人物設定","title":"口罩差分 3","artist":"","src":"art-24.png","person":"埃德蒙（Dracula ．Edmund）","kind":"","medium":"","date":"2026-11-27","bio":"","id":20},{"category":"人物設定","title":"口罩差分 2","artist":"","src":"art-25.png","person":"埃德蒙（Dracula ．Edmund）","kind":"","medium":"","date":"2026-11-27","bio":"","id":19},{"category":"人物設定","title":"口罩差分 1","artist":"","src":"art-26.png","person":"埃德蒙（Dracula ．Edmund）","kind":"","medium":"","date":"2026-11-27","bio":"","id":18},{"category":"人物設定","title":"美瞳＋口罩版線稿","artist":"","src":"art-27.png","person":"埃德蒙（Dracula ．Edmund）","kind":"","medium":"","date":"2026-09-30","bio":"","id":17},{"category":"人物設定","title":"美瞳＋口罩版","artist":"","src":"art-28.png","person":"埃德蒙（Dracula ．Edmund）","kind":"","medium":"","date":"2026-09-30","bio":"","id":16},{"category":"人物設定","title":"尼特版埃德蒙線稿","artist":"","src":"art-29.png","person":"埃德蒙（Dracula ．Edmund）","kind":"","medium":"","date":"2026-09-30","bio":"","id":15},{"category":"人物設定","title":"QQ 人","artist":"","src":"art-30.png","person":"埃德蒙（Dracula ．Edmund）","kind":"","medium":"","date":"2026-09-20","bio":"","id":14},{"category":"人物設定","title":"線稿","artist":"","src":"art-31.png","person":"埃德蒙（Dracula ．Edmund）","kind":"","medium":"","date":"2026-09-17","bio":"","id":13},{"category":"人物設定","title":"底色","artist":"玉木","src":"art-32.png","person":"埃德蒙（Dracula ．Edmund）","kind":"","medium":"","date":"2026-09-17","bio":"","id":12},{"category":"人物設定","title":"角色立繪","artist":"玉木","src":"art-33.png","person":"埃德蒙（Dracula ．Edmund）","kind":"吸血鬼","medium":"電繪","date":"2026-09-17","bio":"第一位吸血鬼！\ndmund自認是最古老高貴的吸血鬼一族🍷\n他自幾百年前便存於世上\n家族的成員\n要麼是名門望族、要麼是聞風喪膽的著名吸血鬼🧛‍♂️\n但Edmund不一樣——\n他直至城堡被村民拿著火把與牧草叉破門時⋯⋯\n他從未離開過家中半步。\n\n在現代，Edmund被叫做尼特族\n他在被驅逐後躲藏在人群中\n靠著逃出來時帶的一些小古董換到錢財\n也慢慢靠鑑定珠寶跟古董找到生存的方法\n就這樣過著偶爾收包裹鑑定賺錢\n整天宅在家不出門的生活⋯⋯","idea":"一些小設定：\nEdmund的頭飾其實是項鍊\n但可能是因為古早版本的吸血鬼有缺陷（？\n他的手指隨著漫長時間\n從無色到發青⋯⋯也漸漸無法做太細緻的動作\n後來就索性直接當頭飾ㄌ\n\n其實臉上有些微的血色是他已經補的\n（不知道化妝但意外的達到相同目的\n用的是茜草根磨粉\n\n出門會穿帽踢外套那種尼特族打扮\n（髮型不會動，最後底線\n\n小少爺體能san 值都是地板等級\n都沒怎麼學。弱爆了！（什麼\n唯一能夠誇讚的是運氣\n雖然說不是麒麟類那種中頭獎型\n但就是偶爾會有小確幸\n（可以設計工作時概率掉小物&撿到錢\n遇到危機時也總是能安全化解\n\n性格方面很怕生，跟人類接觸還是有壓力😰\n（不要拿叉子戳我😭😭😭\n有點懶惰，但對美感有莫名的執著\n喜歡當月光族，家裡不會亂因為沒什麼東西💀\n對於自己在人類社會的地位\n有在血脈裡的自視甚高\n但會因為破門ptsd對陌生人不會明顯\n熟了之後會很無意的使喚人類\n（然後吉祥物被爆揍👊\n\n會透過黑市買血袋\n但口味很挑所以生活費有一半砸在這裡\n（剩下的被買賣閃亮亮揮霍完ㄌ \n前面很中二但我是為了後面的搞笑暴露","id":11},{"category":"人物設定","title":"角色立繪","artist":"讚","src":"art-34.png","person":"雙胞胎小孩👧","kind":"人類","medium":"電繪","date":"2026-10-07","bio":"一隻喜歡吃粉紅色泡泡糖（白色蕾絲連身裙、夾髮夾）\n另一隻總是拿著不同顏色的棒棒糖（黑色蕾絲連身裙、戴髮ㄎㄨˉ）","id":10},{"category":"人物設定","title":"角色立繪","artist":"Mrs.Scarletella","src":"art-35.png","person":"萊莉亞（Lyllia）","kind":"人類","medium":"電繪","date":"2026-09-28","bio":"一個22歲158公分的人類女孩ㄦ\n咖啡色頭髮，咖啡色眼睛\n興趣是做烘焙和打網球（？）\n性格溫和親切，但是惹他生氣的人會在麵包裡吃到杏仁味🫰\n和寵物松鼠麻噠Mata(還沒畫)住在一起","id":9},{"category":"人物設定","title":"","artist":"玉木","src":"art-36.png","person":"直銷哥（候選人 2）","kind":"人類","medium":"電繪","date":"2026-09-24","bio":"做業務十年","id":8},{"category":"人物設定","title":"角色立繪","artist":"玉木","src":"art-37.png","person":"直銷哥（候選人 1）","kind":"人類","medium":"電繪","date":"2026-09-24","bio":"做業務一年","id":7},{"category":"人物設定","title":"角色立繪","artist":"黎明","src":"art-38.png","person":"由詩( Wanderer )","kind":"吸血鬼","medium":"電繪","date":"2026-09-21","bio":"喜歡在城市中各處遊樂的吸血鬼，不喜歡洗澡，有時身上會長蟲子，但不知為何本人氣色很好完全不輸人類。除了氣味一言難盡之外其他部分與常人無顯著差異。","id":6},{"category":"人物設定","title":"人物設定","artist":"","src":"art-39.png","person":"殭殭（Zobi）","kind":"","medium":"","date":"","bio":"","id":5},{"category":"人物設定","title":"差分","artist":"","src":"art-40.png","person":"殭殭（Zobi）","kind":"吸血鬼","medium":"","date":"","bio":"","id":4},{"category":"人物設定","title":"角色立繪","artist":"Kawa","src":"art-41.png","person":"殭殭（Zobi）","kind":"吸血鬼","medium":"電繪","date":"2026-09-18","bio":"在豪宅孤身一人即將餓死的少年，被強行闖入的吸血鬼大姊姊轉變為殭屍吸血鬼。\n頭上的帽子其實是小時候看中國殭屍小說看入迷而做的，本人其實是活死人。","id":3},{"category":"人物設定","title":"作者的其他作品","artist":"","src":"art-42.png","person":"雷米 貝拉密（Remy Bellamy）","kind":"","medium":"","date":"","bio":"","id":2},{"category":"人物設定","title":"人物設定","artist":"","src":"art-43.png","person":"雷米 貝拉密（Remy Bellamy）","kind":"","medium":"","date":"","bio":"","id":1},{"category":"人物設定","title":"","artist":"火焰龍捲風赫克托","src":"art-44.png","person":"雷米 貝拉密（Remy Bellamy）","kind":"吸血鬼","medium":"手繪","date":"2026-09-17","bio":"Age: 17\nGender: Male\nCommunity: Zone 1\nReason for being reported: Caught on CCTV draining the blood of every sheep at the pasture.","id":0}])</script></body></html>
